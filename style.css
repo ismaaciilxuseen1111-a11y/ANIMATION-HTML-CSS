@@ -1,0 +1,89 @@
+
+.content1{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+@keyframes box{
+    from{
+        transform: translate(-700px,-400px );
+    }
+    to{
+        transform: translate(0px );
+    }
+}
+.box{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(43, 226, 165);
+    margin-top: 140px;
+    margin-left: 200px;
+    border-radius: 20px;
+    animation: box 4s;
+
+}
+
+
+.box1{
+    width: 200px;
+    height: 200px;
+    background-color: blueviolet;
+    margin-top: 140px;
+    margin-left: 200px;
+    border-radius: 20px;
+    animation: cont 4s;
+}
+
+@keyframes cont{
+    from{
+        transform: translate(-800px,-500px);
+    }
+    to{
+        transform: translate(0px );
+    }
+}
+.box h1{
+padding-left: 20px;
+padding-top: 70px;
+}
+/* @keyframes cont{
+    from{
+        background-color: cadetblue;
+        border-radius: 0;
+
+    }
+    to{
+        background-color: aquamarine;
+        border-radius: 40px;
+    }
+    
+} */
+ /* @keyframes cont{
+    /* from{
+        transform: rotate(280deg);
+    }
+    to{
+        transform: rotate(180deg);
+    } */
+     /* from{
+        transform: scale(3);
+     }
+     to{
+        transform: scale(-2);
+     }
+ }  */
+   @keyframes cont{
+    100%{
+        background-color: yellow;
+        transform: rotate(260deg);
+    }
+    65%{
+        background-color: green;
+        transform: translate(-800px);
+    }
+    30%{
+        background-color: coral;
+        transform: scale(3);
+    }
+
+   }
